@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile *)",
+      "Bash(java --version)",
+      "Bash(javac /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/PaymentType.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/PaymentException.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/Payment.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/GooglePay.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/PhonePe.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/PayTM.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/PaymentFactory.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/GooglePayFactory.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/PhonePeFactory.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/PayTMFactory.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/PaymentFactoryRegistry.java /Users/sarthakpaliwal/Downloads/FactoryDesignPattern/src/main/java/org/tayatu/Main.java -d /tmp/factory_out)",
+      "Bash(java *)"
+    ]
+  }
+}
